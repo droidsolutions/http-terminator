@@ -52,7 +52,7 @@
     "nyc": "18.0.0",
     "pem": "1.14.8",
     "prettier": "3.10.3",
-    "rimraf": "6.1.5",
+    "rimraf": "6.1.6",
     "semantic-release": "26.0.2",
     "sinon": "22.1.0",
     "source-map-support": "0.5.21",
